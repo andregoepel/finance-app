@@ -9,6 +9,8 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <!-- Lift vulnerable transitive dependencies (MailKit) to patched releases. -->
+    <PackageReference Include="System.Security.Cryptography.Pkcs" />
     <PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" />
     <PackageReference Include="Marten" />
     <PackageReference Include="Quartz.Extensions.Hosting" />
