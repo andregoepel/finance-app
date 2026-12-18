@@ -52,8 +52,7 @@ public static class SetCryptoHoldingCommandHandler
         }
 
         var key = CryptoHolding.KeyFor(command.AccountId, command.CoinGeckoId);
-        var holding =
-            await session.LoadAsync<CryptoHolding>(key, cancellationToken)
+        var holding = await session.LoadAsync<CryptoHolding>(key, cancellationToken)
             ?? new CryptoHolding
             {
                 Id = key,

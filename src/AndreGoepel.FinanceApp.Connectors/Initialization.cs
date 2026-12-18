@@ -35,40 +35,30 @@ public static class Initialization
         // No BaseAddress — the client builds absolute URLs per call because the
         // base differs by environment (Wise sandbox vs production).
         services
-            .AddHttpClient(
-                WiseApiClient.HttpClientName,
-                client => client.Timeout = TimeSpan.FromSeconds(60)
+            .AddHttpClient(WiseApiClient.HttpClientName, client =>
+                client.Timeout = TimeSpan.FromSeconds(60)
             )
             .RemoveAllResilienceHandlers();
         services
-            .AddHttpClient(
-                EnableBankingClient.HttpClientName,
-                client =>
-                {
-                    client.BaseAddress = new Uri("https://api.enablebanking.com/");
-                    client.Timeout = TimeSpan.FromSeconds(60);
-                }
-            )
+            .AddHttpClient(EnableBankingClient.HttpClientName, client =>
+            {
+                client.BaseAddress = new Uri("https://api.enablebanking.com/");
+                client.Timeout = TimeSpan.FromSeconds(60);
+            })
             .RemoveAllResilienceHandlers();
         services
-            .AddHttpClient(
-                FrankfurterExchangeRateProvider.HttpClientName,
-                client =>
-                {
-                    client.BaseAddress = new Uri("https://api.frankfurter.dev/v1/");
-                    client.Timeout = TimeSpan.FromSeconds(30);
-                }
-            )
+            .AddHttpClient(FrankfurterExchangeRateProvider.HttpClientName, client =>
+            {
+                client.BaseAddress = new Uri("https://api.frankfurter.dev/v1/");
+                client.Timeout = TimeSpan.FromSeconds(30);
+            })
             .RemoveAllResilienceHandlers();
         services
-            .AddHttpClient(
-                CoinGeckoPriceProvider.HttpClientName,
-                client =>
-                {
-                    client.BaseAddress = new Uri("https://api.coingecko.com/api/v3/");
-                    client.Timeout = TimeSpan.FromSeconds(30);
-                }
-            )
+            .AddHttpClient(CoinGeckoPriceProvider.HttpClientName, client =>
+            {
+                client.BaseAddress = new Uri("https://api.coingecko.com/api/v3/");
+                client.Timeout = TimeSpan.FromSeconds(30);
+            })
             .RemoveAllResilienceHandlers();
 #pragma warning restore EXTEXP0001
 

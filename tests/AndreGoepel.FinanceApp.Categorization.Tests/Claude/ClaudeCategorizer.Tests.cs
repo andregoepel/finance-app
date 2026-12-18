@@ -25,20 +25,19 @@ public sealed class ClaudeCategorizerTests
         "Health › Health insurance"
     );
 
-    private static string ToolUseResponse(string categorizationsJson) =>
-        $$"""
+    private static string ToolUseResponse(string categorizationsJson) => $$"""
+        {
+          "content": [
+            { "type": "text", "text": "thinking" },
             {
-              "content": [
-                { "type": "text", "text": "thinking" },
-                {
-                  "type": "tool_use",
-                  "name": "categorize_transactions",
-                  "input": { "categorizations": {{categorizationsJson}} }
-                }
-              ],
-              "usage": { "input_tokens": 12, "cache_read_input_tokens": 4200, "output_tokens": 30 }
+              "type": "tool_use",
+              "name": "categorize_transactions",
+              "input": { "categorizations": {{categorizationsJson}} }
             }
-            """;
+          ],
+          "usage": { "input_tokens": 12, "cache_read_input_tokens": 4200, "output_tokens": 30 }
+        }
+        """;
 
     #region ParseResponse
 
