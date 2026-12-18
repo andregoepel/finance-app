@@ -77,8 +77,7 @@ public sealed class ImportBatchPageQueryTests(FinanceMartenFixture fixture) : IA
             Provider = ProviderKind.Dkb,
             Source = $"statement-{index}.csv",
             ParserId = "dkb-csv-v1",
-            ImportedAt =
-                importedAt
+            ImportedAt = importedAt
                 ?? new DateTimeOffset(2026, 9, 1, 0, 0, 0, TimeSpan.Zero).AddDays(-index),
             TotalRows = 1,
             ImportedCount = 1,

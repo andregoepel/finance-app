@@ -49,8 +49,7 @@ internal sealed class MartenCredentialStore(
             // represented by no document at all, see GetInfoAsync). So the "neither new
             // nor existing" null ProtectOrKeepExisting can return is a caller error here,
             // not a legitimate state to persist.
-            var protectedPayload =
-                protector.ProtectOrKeepExisting(secret, existingCiphertext: null)
+            var protectedPayload = protector.ProtectOrKeepExisting(secret, existingCiphertext: null)
                 ?? throw new ArgumentException("A secret is required.", nameof(secret));
             session.Store(new ProviderCredential { Id = key, ProtectedPayload = protectedPayload });
         }

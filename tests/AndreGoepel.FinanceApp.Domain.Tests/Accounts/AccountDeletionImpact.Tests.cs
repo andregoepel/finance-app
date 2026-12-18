@@ -20,10 +20,7 @@ public sealed class AccountDeletionImpactTests
     public void IsAccountOnly_AnyAttachedData_IsFalse()
     {
         // Arrange
-        var impact = AccountDeletionImpact.Nothing with
-        {
-            PlannedItemsDetached = 1,
-        };
+        var impact = AccountDeletionImpact.Nothing with { PlannedItemsDetached = 1 };
 
         // Act / Assert
         Assert.False(impact.IsAccountOnly);

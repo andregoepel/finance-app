@@ -38,10 +38,7 @@ public sealed class AccountDeletionDescriptionTests
     public void Build_SingleTransaction_UsesSingularWording()
     {
         // Arrange
-        var impact = AccountDeletionImpact.Nothing with
-        {
-            Transactions = 1,
-        };
+        var impact = AccountDeletionImpact.Nothing with { Transactions = 1 };
 
         // Act
         var en = Build(impact, "en");
@@ -56,10 +53,7 @@ public sealed class AccountDeletionDescriptionTests
     public void Build_TwoTransactions_UsesPluralWording()
     {
         // Arrange
-        var impact = AccountDeletionImpact.Nothing with
-        {
-            Transactions = 2,
-        };
+        var impact = AccountDeletionImpact.Nothing with { Transactions = 2 };
 
         // Act / Assert
         Assert.Equal("Deletes the account plus 2 transactions.", Build(impact, "en"));
@@ -103,10 +97,7 @@ public sealed class AccountDeletionDescriptionTests
     public void Build_OnlyCounterpartsAffected_StillNamesTheAccountDeletion()
     {
         // Arrange
-        var impact = AccountDeletionImpact.Nothing with
-        {
-            TransfersUnlinked = 1,
-        };
+        var impact = AccountDeletionImpact.Nothing with { TransfersUnlinked = 1 };
 
         // Act
         var en = Build(impact, "en");

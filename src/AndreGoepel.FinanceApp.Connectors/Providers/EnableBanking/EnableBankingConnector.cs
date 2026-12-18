@@ -102,8 +102,9 @@ public sealed class EnableBankingConnector(
 
         // Counterparty is the other party: on a debit we paid the creditor; on a
         // credit we were paid by the debtor. Fall back to whichever name is present.
-        var counterparty =
-            (isDebit ? t.CreditorName : t.DebtorName) ?? t.CreditorName ?? t.DebtorName;
+        var counterparty = (isDebit ? t.CreditorName : t.DebtorName)
+            ?? t.CreditorName
+            ?? t.DebtorName;
 
         var description =
             t.RemittanceInformation.Count > 0

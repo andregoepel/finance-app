@@ -133,9 +133,8 @@ public sealed class CategorizationHistoryTests
             ["UNIQA", "UNIQA"],
             examples.ForBatch.Select(example => example.Counterparty).ToList()
         );
-        Assert.All(
-            examples.ForBatch,
-            example => Assert.Equal("Health › Health insurance", example.CategoryPath)
+        Assert.All(examples.ForBatch, example =>
+            Assert.Equal("Health › Health insurance", example.CategoryPath)
         );
         Assert.Equal(
             ["Hofer", "Spar", "Billa"],

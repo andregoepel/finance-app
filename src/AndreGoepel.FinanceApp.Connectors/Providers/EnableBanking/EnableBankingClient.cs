@@ -101,17 +101,16 @@ internal sealed class EnableBankingClient(
             );
         }
 
-        var accounts =
-            (root?["accounts"] as JsonArray)
-                ?.Select(a => new EnableBankingSessionAccount(
-                    a?["uid"]?.GetValue<string>() ?? "",
-                    a?["identification_hash"]?.GetValue<string>() ?? "",
-                    a?["account_id"]?["iban"]?.GetValue<string>(),
-                    a?["name"]?.GetValue<string>(),
-                    a?["currency"]?.GetValue<string>() ?? ""
-                ))
-                .Where(a => !string.IsNullOrEmpty(a.Uid))
-                .ToList()
+        var accounts = (root?["accounts"] as JsonArray)
+            ?.Select(a => new EnableBankingSessionAccount(
+                a?["uid"]?.GetValue<string>() ?? "",
+                a?["identification_hash"]?.GetValue<string>() ?? "",
+                a?["account_id"]?["iban"]?.GetValue<string>(),
+                a?["name"]?.GetValue<string>(),
+                a?["currency"]?.GetValue<string>() ?? ""
+            ))
+            .Where(a => !string.IsNullOrEmpty(a.Uid))
+            .ToList()
             ?? [];
 
         var validUntil = ParseDate(root?["access"]?["valid_until"]) ?? DateTimeOffset.UtcNow;
@@ -233,11 +232,10 @@ internal sealed class EnableBankingClient(
             return false;
         }
 
-        var remittance =
-            (entry?["remittance_information"] as JsonArray)
-                ?.Select(r => r?.GetValue<string>() ?? "")
-                .Where(r => r.Length > 0)
-                .ToList()
+        var remittance = (entry?["remittance_information"] as JsonArray)
+            ?.Select(r => r?.GetValue<string>() ?? "")
+            .Where(r => r.Length > 0)
+            .ToList()
             ?? [];
 
         transaction = new EnableBankingTransaction(
