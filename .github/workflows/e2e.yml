@@ -13,3 +13,4 @@ jobs:
     with:
       e2e-project: tests/AndreGoepel.FinanceApp.E2ETests/AndreGoepel.FinanceApp.E2ETests.csproj
       global-json-file: global.json
+      target-framework: net11.0

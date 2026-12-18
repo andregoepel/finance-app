@@ -210,10 +210,7 @@
         }
 
         isSaving = true;
-        // Force the disabled state to render and flush to the browser before the
-        // save round-trip runs; otherwise the UI only repaints once the whole
-        // handler has completed and the disable is never visible.
-        StateHasChanged();
+        // Yield so Blazor renders the disabled state before the save round-trip runs.
         await Task.Yield();
         try
         {
