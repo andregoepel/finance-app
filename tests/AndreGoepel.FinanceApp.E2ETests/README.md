@@ -34,7 +34,7 @@ pages (`/`, `/transactions`, `/import`, `/settings/*`, …) live in `src/AndreGo
 
    ```bash
    # from the repo root:
-   pwsh tests/AndreGoepel.FinanceApp.E2ETests/bin/Debug/net10.0/playwright.ps1 install chromium
+   pwsh tests/AndreGoepel.FinanceApp.E2ETests/bin/Debug/net11.0/playwright.ps1 install chromium
    ```
 
 ### Using Podman instead of Docker

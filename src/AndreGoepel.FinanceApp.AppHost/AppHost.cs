@@ -19,7 +19,7 @@ var (_, financeAppDb) = builder.AddStandardPostgres(
 );
 
 builder
-    .AddProject<Projects.AndreGoepel_FinanceApp>("financeapp")
+    .AddDotnetProject("financeapp", "../AndreGoepel.FinanceApp/AndreGoepel.FinanceApp.csproj")
     .WithReference(financeAppDb)
     .WithEnvironment("EmailSender__SenderName", "Finance")
     .WithEnvironment("EmailSender__SenderEmail", "no-reply@localhost.dev")

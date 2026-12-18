@@ -1,3 +1,4 @@
+using System.Globalization;
 using System.Net;
 using System.Text;
 using AndreGoepel.FinanceApp.Connectors.Providers.Wise;
@@ -97,13 +98,13 @@ public sealed class WiseActivitiesTests
     }
 
     [Theory]
-    [InlineData("666 EUR", -666, "EUR")]
-    [InlineData("<positive>+ 3.53 GBP</positive>", 3.53, "GBP")]
-    [InlineData("- 1,000.66 USD", -1000.66, "USD")]
-    [InlineData("<positive>1,500 EUR</positive>", 1500, "EUR")]
+    [InlineData("666 EUR", "-666", "EUR")]
+    [InlineData("<positive>+ 3.53 GBP</positive>", "3.53", "GBP")]
+    [InlineData("- 1,000.66 USD", "-1000.66", "USD")]
+    [InlineData("<positive>1,500 EUR</positive>", "1500", "EUR")]
     public void TryParseDisplayAmount_HandlesSignsMarkupAndSeparators(
         string display,
-        decimal expectedAmount,
+        string expectedAmount,
         string expectedCurrency
     )
     {
@@ -112,7 +113,7 @@ public sealed class WiseActivitiesTests
 
         // Assert
         Assert.True(parsed);
-        Assert.Equal(expectedAmount, amount);
+        Assert.Equal(decimal.Parse(expectedAmount, CultureInfo.InvariantCulture), amount);
         Assert.Equal(expectedCurrency, currency);
     }
 
