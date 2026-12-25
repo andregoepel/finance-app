@@ -4,11 +4,11 @@
     "net11.0": {
       "AndreGoepel.Testing.Bunit": {
         "type": "Direct",
-        "requested": "[2.0.0, )",
-        "resolved": "2.0.0",
-        "contentHash": "FSO6mZzkmJTpVquUk2q8WzvcaeTZ2Fh2GWoXeU6I0e++QvC8dY7gR3DlGYUTb0TLubo+f6Kqdum24WwGDgz29w==",
+        "requested": "[2.0.2, )",
+        "resolved": "2.0.2",
+        "contentHash": "TseAJnzU6vv7vdLmcjkpbPJbrxRZIxq6jEpJ2acvm8v4HqIan6IoXMnJGo7mEOa9DQikrxHk5V8V9mRq3XjTEQ==",
         "dependencies": {
-          "AngleSharp": "1.11.1",
+          "AngleSharp": "1.11.2",
           "bunit": "2.15.2"
         }
       },
@@ -67,13 +67,13 @@
       },
       "AndreGoepel.AppFoundation.Core": {
         "type": "Transitive",
-        "resolved": "3.0.0",
-        "contentHash": "h3qm6CMx6p9qy6cuswZT456PeeMTzoamfl11ze+FgNDSjhBIxGyKfmE2wgC7JoYiEIYPizc/VK4dUf/YtmkFkg=="
+        "resolved": "3.0.1",
+        "contentHash": "DOjUD8Ym/qOGucQKbreesovtW07SGSTijTIVk2yghHj3Wvs91RP82PhsEwlS0hSSdJps7PUzM5XvV8kbOObEEw=="
       },
       "AndreGoepel.AppFoundation.MailService": {
         "type": "Transitive",
-        "resolved": "3.0.0",
-        "contentHash": "/w5bG8/Xen7wMM8NgeAk4O5CTvKI4IbHwD11+1xD+NIGCVoVr6AUdrcNabLpgMy24AuuWRfh2CzZDzWmWTLmsA==",
+        "resolved": "3.0.1",
+        "contentHash": "NXGzclp00q0W9ETeSHN/GHyrko3z6wfSCOVZhJNWkkGtAd5B2TBm/nGIHVc89+5Py1xeLPeqCCHJgCEK6MmClw==",
         "dependencies": {
           "AndreGoepel.Core": "2.0.0",
           "AndreGoepel.Marten.Configuration": "2.0.0",
@@ -85,8 +85,8 @@
       },
       "AndreGoepel.AppFoundation.ServiceDefaults": {
         "type": "Transitive",
-        "resolved": "3.0.0",
-        "contentHash": "pYj8SAf8K7hssDn4U9am3+S2P4JJxizY/SPJAGYZ13M2XP2MswMnMk6J9iP2C4XHHPTmOVl3h7I8zv7wYNUwog==",
+        "resolved": "3.0.1",
+        "contentHash": "ygDeF5UrjE42tgju48y5VW9dhmIK82MnRY8OpBK80HWYZ36PrJBYe43uuhTeHxrZmP/gA0sEuE/Q50nb5oaeHQ==",
         "dependencies": {
           "Microsoft.Extensions.Http.Resilience": "11.1.0",
           "Microsoft.Extensions.ServiceDiscovery": "11.1.0",
@@ -99,12 +99,12 @@
       },
       "AndreGoepel.Marten.Identity": {
         "type": "Transitive",
-        "resolved": "3.0.1",
-        "contentHash": "E/6eXZCRzu49Ogk9aSYcAhj7Civ54cngufjJ0jK8rMGGRPPKij8sCvWHcJdIt3zcvMgYNdbQ1vEcu7cmL2k6eA==",
+        "resolved": "3.0.3",
+        "contentHash": "92vzXXsp4tGNa8wDUte/z/cFcNrzVr4PDgolMiZ5dBrakP/oZq0CPEygxSUjubLKOJzG4V2wiUe8yNtVIKZKqw==",
         "dependencies": {
           "AndreGoepel.Core": "2.0.0",
           "AndreGoepel.Marten.Configuration": "2.0.0",
-          "AndreGoepel.Marten.Identity.Abstractions": "3.0.1",
+          "AndreGoepel.Marten.Identity.Abstractions": "3.0.3",
           "Marten": "10.3.0",
           "Marten.AspNetCore": "10.3.0",
           "Quartz.Extensions.Hosting": "4.10.0"
@@ -112,13 +112,13 @@
       },
       "AndreGoepel.Marten.Identity.Abstractions": {
         "type": "Transitive",
-        "resolved": "3.0.1",
-        "contentHash": "Jy/0tpvZbNZ9/FlVvtjyfB/4FsPe0z/zjfckAxOGGljC1sWne2LYBnKWFrSVVhaqA+EXQ8KXchQk12SUTR2tQQ=="
+        "resolved": "3.0.3",
+        "contentHash": "MoGOwhXx0Tr0m6t9cQPuqyM0CxfpfGU09B2h0HzR7QE8Na0d3TeaQjpNzpGb8r7+r7w5qbDX8Zd1gGzxYMTWkQ=="
       },
       "AngleSharp": {
         "type": "Transitive",
-        "resolved": "1.11.1",
-        "contentHash": "BskcFc5NYE33WUoUQyL3xOimeaWRlkV7pSdEfgVal20l9qoS/L1dwDBxug9nGVzWk7FF68HPtHWD6XgjrK1x3w=="
+        "resolved": "1.11.2",
+        "contentHash": "Ny7ABb9kPRu93VQj53mjrQ1fhymWaFtYRg2ZqaV3CKEOYrqe5NLKhJSp0MluU3Hj0edPkqbG8XwHezYpnGvVIQ=="
       },
       "AngleSharp.Css": {
         "type": "Transitive",
@@ -861,14 +861,14 @@
       "andregoepel.financeapp": {
         "type": "Project",
         "dependencies": {
-          "AndreGoepel.AppFoundation": "[3.0.0, )",
-          "AndreGoepel.AppFoundation.Hosting": "[3.0.0, )",
+          "AndreGoepel.AppFoundation": "[3.0.1, )",
+          "AndreGoepel.AppFoundation.Hosting": "[3.0.1, )",
           "AndreGoepel.Core": "[2.0.0, )",
           "AndreGoepel.Design.Blazor": "[2.0.1, )",
           "AndreGoepel.FinanceApp.Categorization": "[1.0.0, )",
           "AndreGoepel.FinanceApp.Connectors": "[1.0.0, )",
           "AndreGoepel.FinanceApp.Domain": "[1.0.0, )",
-          "AndreGoepel.Marten.Identity.Blazor": "[3.0.1, )",
+          "AndreGoepel.Marten.Identity.Blazor": "[3.0.3, )",
           "Marten": "[10.4.0, )",
           "Microsoft.VisualStudio.Azure.Containers.Tools.Targets": "[1.23.0, )",
           "Quartz.Extensions.Hosting": "[4.10.0, )",
@@ -904,13 +904,13 @@
       },
       "AndreGoepel.AppFoundation": {
         "type": "CentralTransitive",
-        "requested": "[3.0.0, )",
-        "resolved": "3.0.0",
-        "contentHash": "XAZ739+VapvJ2fLytM250P5LYlvzi06I4NkdM+YsAPndaiAvbrMnnM38vhN0K9Hj4HjzP6cyqTGBBHs5KjS0JA==",
+        "requested": "[3.0.1, )",
+        "resolved": "3.0.1",
+        "contentHash": "SpgkBppKzTHm7JLIu9oADttJ5jyxSd8eze+N3GzJCZ87jcgAbvVCTFCZyu9+MLXx6Qqtq0NGKT2s3VyxrKNByA==",
         "dependencies": {
-          "AndreGoepel.AppFoundation.Core": "3.0.0",
-          "AndreGoepel.AppFoundation.MailService": "3.0.0",
-          "AndreGoepel.Design.Blazor": "2.0.0",
+          "AndreGoepel.AppFoundation.Core": "3.0.1",
+          "AndreGoepel.AppFoundation.MailService": "3.0.1",
+          "AndreGoepel.Design.Blazor": "2.0.1",
           "AndreGoepel.Marten.Identity.Blazor": "3.0.1",
           "Marten": "10.4.0",
           "Npgsql": "11.0.0",
@@ -920,14 +920,14 @@
       },
       "AndreGoepel.AppFoundation.Hosting": {
         "type": "CentralTransitive",
-        "requested": "[3.0.0, )",
-        "resolved": "3.0.0",
-        "contentHash": "KTufdyzTUsz6aYnDqe5DdS23k97jBMHlOTha7ZGLjxC0yIrXj/JTF/cauNDv2U9g4Q3DK/SQraryT4KqaJVZ/g==",
+        "requested": "[3.0.1, )",
+        "resolved": "3.0.1",
+        "contentHash": "fgrU9sSbcxRDtwRC8X++InKrhqo3/6At9qRbcEYPz07RCvGTGO+1ltrlBZTWQY7E//GxiW2pTYBA8TfZKShZ9A==",
         "dependencies": {
-          "AndreGoepel.AppFoundation": "3.0.0",
-          "AndreGoepel.AppFoundation.Core": "3.0.0",
-          "AndreGoepel.AppFoundation.MailService": "3.0.0",
-          "AndreGoepel.AppFoundation.ServiceDefaults": "3.0.0",
+          "AndreGoepel.AppFoundation": "3.0.1",
+          "AndreGoepel.AppFoundation.Core": "3.0.1",
+          "AndreGoepel.AppFoundation.MailService": "3.0.1",
+          "AndreGoepel.AppFoundation.ServiceDefaults": "3.0.1",
           "AndreGoepel.Marten.Configuration": "2.0.0",
           "AndreGoepel.Marten.Identity.Blazor": "3.0.1",
           "Marten": "10.4.0",
@@ -966,13 +966,13 @@
       },
       "AndreGoepel.Marten.Identity.Blazor": {
         "type": "CentralTransitive",
-        "requested": "[3.0.1, )",
-        "resolved": "3.0.1",
-        "contentHash": "dtiVFSqpeJCM2DkRgpRAiMgc8y1eBOXFi/FtOjjwh/YDz3FueIxSGZOIXQNcBkMNLJ7BKuMhBTdstWSNPp2Odw==",
+        "requested": "[3.0.3, )",
+        "resolved": "3.0.3",
+        "contentHash": "aborH/g4c0KQ9KbV84SqrASoN7eRbhAOCFtF252wHHj+Ysj/+3YEp9x1oaoXwTFf3aEY2EGZ91LoBGsZM1gZqw==",
         "dependencies": {
           "AndreGoepel.Design.Blazor": "2.0.0",
           "AndreGoepel.Marten.Configuration": "2.0.0",
-          "AndreGoepel.Marten.Identity": "3.0.1",
+          "AndreGoepel.Marten.Identity": "3.0.3",
           "Marten": "10.3.0",
           "Radzen.Blazor": "13.8.0"
         }
