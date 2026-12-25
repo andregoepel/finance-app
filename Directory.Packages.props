@@ -4,18 +4,18 @@
   </PropertyGroup>
 
   <ItemGroup Label="AndreGoepel">
-    <PackageVersion Include="AndreGoepel.AppFoundation" Version="3.0.0" />
-    <PackageVersion Include="AndreGoepel.AppFoundation.Aspire" Version="3.0.0" />
-    <PackageVersion Include="AndreGoepel.AppFoundation.Hosting" Version="3.0.0" />
+    <PackageVersion Include="AndreGoepel.AppFoundation" Version="3.0.1" />
+    <PackageVersion Include="AndreGoepel.AppFoundation.Aspire" Version="3.0.1" />
+    <PackageVersion Include="AndreGoepel.AppFoundation.Hosting" Version="3.0.1" />
     <PackageVersion Include="AndreGoepel.Core" Version="2.0.0" />
     <PackageVersion Include="AndreGoepel.Design.Blazor" Version="2.0.1" />
     <PackageVersion Include="AndreGoepel.Marten.Configuration" Version="2.0.0" />
-    <PackageVersion Include="AndreGoepel.Marten.Identity.Blazor" Version="3.0.1" />
+    <PackageVersion Include="AndreGoepel.Marten.Identity.Blazor" Version="3.0.3" />
   </ItemGroup>
 
   <ItemGroup Label="AndreGoepel Testing">
-    <PackageVersion Include="AndreGoepel.Testing.Bunit" Version="2.0.0" />
-    <PackageVersion Include="AndreGoepel.Testing.E2E" Version="2.0.0" />
+    <PackageVersion Include="AndreGoepel.Testing.Bunit" Version="2.0.2" />
+    <PackageVersion Include="AndreGoepel.Testing.E2E" Version="2.0.2" />
   </ItemGroup>
 
   <ItemGroup Label="Aspire">
@@ -29,13 +29,13 @@
   </ItemGroup>
 
   <ItemGroup Label="Libraries">
-    <PackageVersion Include="Marten" Version="10.4.0" />
-    <PackageVersion Include="WolverineFx.Marten" Version="7.2.0" />
+    <PackageVersion Include="Marten" Version="10.7.0" />
+    <PackageVersion Include="WolverineFx.Marten" Version="7.4.3" />
     <PackageVersion Include="Microsoft.AspNetCore.DataProtection.Abstractions" Version="11.0.1" />
     <PackageVersion Include="Microsoft.Extensions.Http" Version="11.0.1" />
     <PackageVersion Include="Microsoft.Extensions.Http.Resilience" Version="11.1.0" />
-    <PackageVersion Include="Quartz.Extensions.Hosting" Version="4.10.0" />
-    <PackageVersion Include="Radzen.Blazor" Version="13.8.1" />
+    <PackageVersion Include="Quartz.Extensions.Hosting" Version="4.10.1" />
+    <PackageVersion Include="Radzen.Blazor" Version="13.8.2" />
     <PackageVersion Include="Microsoft.Extensions.Localization.Abstractions" Version="11.0.1" />
     <PackageVersion
       Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets"

@@ -4,13 +4,13 @@
     "net11.0": {
       "AndreGoepel.AppFoundation": {
         "type": "Direct",
-        "requested": "[3.0.0, )",
-        "resolved": "3.0.0",
-        "contentHash": "XAZ739+VapvJ2fLytM250P5LYlvzi06I4NkdM+YsAPndaiAvbrMnnM38vhN0K9Hj4HjzP6cyqTGBBHs5KjS0JA==",
+        "requested": "[3.0.1, )",
+        "resolved": "3.0.1",
+        "contentHash": "SpgkBppKzTHm7JLIu9oADttJ5jyxSd8eze+N3GzJCZ87jcgAbvVCTFCZyu9+MLXx6Qqtq0NGKT2s3VyxrKNByA==",
         "dependencies": {
-          "AndreGoepel.AppFoundation.Core": "3.0.0",
-          "AndreGoepel.AppFoundation.MailService": "3.0.0",
-          "AndreGoepel.Design.Blazor": "2.0.0",
+          "AndreGoepel.AppFoundation.Core": "3.0.1",
+          "AndreGoepel.AppFoundation.MailService": "3.0.1",
+          "AndreGoepel.Design.Blazor": "2.0.1",
           "AndreGoepel.Marten.Identity.Blazor": "3.0.1",
           "Marten": "10.4.0",
           "Npgsql": "11.0.0",
@@ -20,14 +20,14 @@
       },
       "AndreGoepel.AppFoundation.Hosting": {
         "type": "Direct",
-        "requested": "[3.0.0, )",
-        "resolved": "3.0.0",
-        "contentHash": "KTufdyzTUsz6aYnDqe5DdS23k97jBMHlOTha7ZGLjxC0yIrXj/JTF/cauNDv2U9g4Q3DK/SQraryT4KqaJVZ/g==",
+        "requested": "[3.0.1, )",
+        "resolved": "3.0.1",
+        "contentHash": "fgrU9sSbcxRDtwRC8X++InKrhqo3/6At9qRbcEYPz07RCvGTGO+1ltrlBZTWQY7E//GxiW2pTYBA8TfZKShZ9A==",
         "dependencies": {
-          "AndreGoepel.AppFoundation": "3.0.0",
-          "AndreGoepel.AppFoundation.Core": "3.0.0",
-          "AndreGoepel.AppFoundation.MailService": "3.0.0",
-          "AndreGoepel.AppFoundation.ServiceDefaults": "3.0.0",
+          "AndreGoepel.AppFoundation": "3.0.1",
+          "AndreGoepel.AppFoundation.Core": "3.0.1",
+          "AndreGoepel.AppFoundation.MailService": "3.0.1",
+          "AndreGoepel.AppFoundation.ServiceDefaults": "3.0.1",
           "AndreGoepel.Marten.Configuration": "2.0.0",
           "AndreGoepel.Marten.Identity.Blazor": "3.0.1",
           "Marten": "10.4.0",
@@ -57,28 +57,28 @@
       },
       "AndreGoepel.Marten.Identity.Blazor": {
         "type": "Direct",
-        "requested": "[3.0.1, )",
-        "resolved": "3.0.1",
-        "contentHash": "dtiVFSqpeJCM2DkRgpRAiMgc8y1eBOXFi/FtOjjwh/YDz3FueIxSGZOIXQNcBkMNLJ7BKuMhBTdstWSNPp2Odw==",
+        "requested": "[3.0.3, )",
+        "resolved": "3.0.3",
+        "contentHash": "aborH/g4c0KQ9KbV84SqrASoN7eRbhAOCFtF252wHHj+Ysj/+3YEp9x1oaoXwTFf3aEY2EGZ91LoBGsZM1gZqw==",
         "dependencies": {
           "AndreGoepel.Design.Blazor": "2.0.0",
           "AndreGoepel.Marten.Configuration": "2.0.0",
-          "AndreGoepel.Marten.Identity": "3.0.1",
+          "AndreGoepel.Marten.Identity": "3.0.3",
           "Marten": "10.3.0",
           "Radzen.Blazor": "13.8.0"
         }
       },
       "Marten": {
         "type": "Direct",
-        "requested": "[10.4.0, )",
-        "resolved": "10.4.0",
-        "contentHash": "DHUG73SNk8nD5RoYYbMHcfS24O9nEYTrdcohjj4kjC0RpiD5KB/luA/SGIAaMvSeSSG593ylXB0LD9WuSjhrwA==",
+        "requested": "[10.7.0, )",
+        "resolved": "10.7.0",
+        "contentHash": "NaCruJwgvmYMqiGRztY6hfRqm73juP3xPDzs2kmDGim/Lk22TjrHVRbkmHesTeFAaQHSYMsBQsBe6pYAdOR6gg==",
         "dependencies": {
-          "JasperFx": "3.27.0",
-          "JasperFx.Events": "3.27.0",
+          "JasperFx": "3.38.1",
+          "JasperFx.Events": "3.38.1",
           "Microsoft.IO.RecyclableMemoryStream": "3.0.1",
-          "Weasel.Postgresql": "10.2.0",
-          "Weasel.Storage": "10.2.0"
+          "Weasel.Postgresql": "10.5.0",
+          "Weasel.Storage": "10.5.0"
         }
       },
       "Microsoft.AspNetCore.App.Internal.Assets": {
@@ -95,31 +95,31 @@
       },
       "Quartz.Extensions.Hosting": {
         "type": "Direct",
-        "requested": "[4.10.0, )",
-        "resolved": "4.10.0",
-        "contentHash": "e7+Y3lQgMbtS2J2gwIzIplPMb9bmUc8T6QXYH1QhhFSocY5Lv/zR7uXIGaHm9F2QimIZRQhiF0xB0BhJJCywpQ==",
+        "requested": "[4.10.1, )",
+        "resolved": "4.10.1",
+        "contentHash": "JAxGMKJF/6AuwpNOgkX/opdFUdwD6sji6ac5Ed9DT8raoqRUNzTe8kKDxUta5SAp/hlxj4bSJxQQCZ6Fd2qX4w==",
         "dependencies": {
-          "Quartz": "4.10.0"
+          "Quartz": "4.10.1"
         }
       },
       "Radzen.Blazor": {
         "type": "Direct",
-        "requested": "[13.8.1, )",
-        "resolved": "13.8.1",
-        "contentHash": "BlzL7qGRCovLN2qLRd2HKkjQaeIYAznzup/0NV1cjzBCg5+ooGkTJ2aVq9Om1egjkVDj59P1PXS1oc9raDMj1A==",
+        "requested": "[13.8.2, )",
+        "resolved": "13.8.2",
+        "contentHash": "OSrHa9hkcljNwM5RNblgMlrlxadSvW4MocwB1agp/ofnO4Sap9BPsHbsGImeynigXrm05w7aKU6LbwTBQ8gdzA==",
         "dependencies": {
           "Microsoft.Extensions.AI": "10.11.1"
         }
       },
       "AndreGoepel.AppFoundation.Core": {
         "type": "Transitive",
-        "resolved": "3.0.0",
-        "contentHash": "h3qm6CMx6p9qy6cuswZT456PeeMTzoamfl11ze+FgNDSjhBIxGyKfmE2wgC7JoYiEIYPizc/VK4dUf/YtmkFkg=="
+        "resolved": "3.0.1",
+        "contentHash": "DOjUD8Ym/qOGucQKbreesovtW07SGSTijTIVk2yghHj3Wvs91RP82PhsEwlS0hSSdJps7PUzM5XvV8kbOObEEw=="
       },
       "AndreGoepel.AppFoundation.MailService": {
         "type": "Transitive",
-        "resolved": "3.0.0",
-        "contentHash": "/w5bG8/Xen7wMM8NgeAk4O5CTvKI4IbHwD11+1xD+NIGCVoVr6AUdrcNabLpgMy24AuuWRfh2CzZDzWmWTLmsA==",
+        "resolved": "3.0.1",
+        "contentHash": "NXGzclp00q0W9ETeSHN/GHyrko3z6wfSCOVZhJNWkkGtAd5B2TBm/nGIHVc89+5Py1xeLPeqCCHJgCEK6MmClw==",
         "dependencies": {
           "AndreGoepel.Core": "2.0.0",
           "AndreGoepel.Marten.Configuration": "2.0.0",
@@ -131,8 +131,8 @@
       },
       "AndreGoepel.AppFoundation.ServiceDefaults": {
         "type": "Transitive",
-        "resolved": "3.0.0",
-        "contentHash": "pYj8SAf8K7hssDn4U9am3+S2P4JJxizY/SPJAGYZ13M2XP2MswMnMk6J9iP2C4XHHPTmOVl3h7I8zv7wYNUwog==",
+        "resolved": "3.0.1",
+        "contentHash": "ygDeF5UrjE42tgju48y5VW9dhmIK82MnRY8OpBK80HWYZ36PrJBYe43uuhTeHxrZmP/gA0sEuE/Q50nb5oaeHQ==",
         "dependencies": {
           "Microsoft.Extensions.Http.Resilience": "11.1.0",
           "Microsoft.Extensions.ServiceDiscovery": "11.1.0",
@@ -145,12 +145,12 @@
       },
       "AndreGoepel.Marten.Identity": {
         "type": "Transitive",
-        "resolved": "3.0.1",
-        "contentHash": "E/6eXZCRzu49Ogk9aSYcAhj7Civ54cngufjJ0jK8rMGGRPPKij8sCvWHcJdIt3zcvMgYNdbQ1vEcu7cmL2k6eA==",
+        "resolved": "3.0.3",
+        "contentHash": "92vzXXsp4tGNa8wDUte/z/cFcNrzVr4PDgolMiZ5dBrakP/oZq0CPEygxSUjubLKOJzG4V2wiUe8yNtVIKZKqw==",
         "dependencies": {
           "AndreGoepel.Core": "2.0.0",
           "AndreGoepel.Marten.Configuration": "2.0.0",
-          "AndreGoepel.Marten.Identity.Abstractions": "3.0.1",
+          "AndreGoepel.Marten.Identity.Abstractions": "3.0.3",
           "Marten": "10.3.0",
           "Marten.AspNetCore": "10.3.0",
           "Quartz.Extensions.Hosting": "4.10.0"
@@ -158,8 +158,8 @@
       },
       "AndreGoepel.Marten.Identity.Abstractions": {
         "type": "Transitive",
-        "resolved": "3.0.1",
-        "contentHash": "Jy/0tpvZbNZ9/FlVvtjyfB/4FsPe0z/zjfckAxOGGljC1sWne2LYBnKWFrSVVhaqA+EXQ8KXchQk12SUTR2tQQ=="
+        "resolved": "3.0.3",
+        "contentHash": "MoGOwhXx0Tr0m6t9cQPuqyM0CxfpfGU09B2h0HzR7QE8Na0d3TeaQjpNzpGb8r7+r7w5qbDX8Zd1gGzxYMTWkQ=="
       },
       "Cronos": {
         "type": "Transitive",
@@ -183,8 +183,8 @@
       },
       "JasperFx": {
         "type": "Transitive",
-        "resolved": "3.30.0",
-        "contentHash": "B4TAhoR0862ZrWAtt8GzSJ8CyPCHCY7jTQp8lM/y10MunSnT93PANgd3ATec9CVI82+6e853Hfylew0QH+qpOQ==",
+        "resolved": "3.38.1",
+        "contentHash": "pJMOB6I8lnJyQiCjXKSO7jGnhkSL4E4o5fmKwvZYONmGwkw/oxMAai9dbCQtq201UBNtZGaNgIL+XraoNcZAxg==",
         "dependencies": {
           "FastExpressionCompiler": "6.0.0",
           "ImTools": "4.0.0",
@@ -195,10 +195,10 @@
       },
       "JasperFx.Events": {
         "type": "Transitive",
-        "resolved": "3.30.0",
-        "contentHash": "63phSeWKS8hQvI/7iL5qChUA7eP2vUKhQuPf0Yuad+w4E6mWkLiryOlZYhLSWWxcB92smOGTfucTJPPQDzBWcQ==",
+        "resolved": "3.38.1",
+        "contentHash": "hY1y7wlgOR9VNofQxbJ3aUDdM+BmHDpISsTx2K/0O9GepE8S9/tCMcvV4ArQeUb2t8tZ8E/sfEdMC8QRzQJXzg==",
         "dependencies": {
-          "JasperFx": "3.30.0"
+          "JasperFx": "3.38.1"
         }
       },
       "JasperFx.RuntimeCompiler": {
@@ -214,8 +214,8 @@
       },
       "JasperFx.SourceGenerator": {
         "type": "Transitive",
-        "resolved": "3.30.0",
-        "contentHash": "asVr2400AIxd1JEDxU37NoFNdoJcBB0Oh/OfzduooY7sEPeoa3rc8zvJV3f/Os0jbqx3RnE32IffnVa6UYbqxw=="
+        "resolved": "3.38.1",
+        "contentHash": "qm5EQWPoc3Fy+/+Kr+hv0p1qqLykQRH1hDCHx4xsmFB/ojdmmxPoaEBfDjZpXgBfxWAbc4Yiy4gLIojBean7VA=="
       },
       "MailKit": {
         "type": "Transitive",
@@ -578,8 +578,8 @@
       },
       "Quartz": {
         "type": "Transitive",
-        "resolved": "4.10.0",
-        "contentHash": "mKpAkGzaC4s5GpzWb4l4byCcM6EL5HATPtiywtkOqXe/s2dpXzeDsXUIcp/ooufIefPeCvHS2q1fpxVNK4n/9w=="
+        "resolved": "4.10.1",
+        "contentHash": "Je1hwlZESpr6Vw/lnNY9jiwqhkoyAgMxufj3q/pCS9bXMlCD6jZjJG0YmEGMvUngu4m5cHziJufYNgteCXG2yg=="
       },
       "Quartz.Serialization.SystemTextJson": {
         "type": "Transitive",
@@ -657,66 +657,66 @@
       },
       "Weasel.Core": {
         "type": "Transitive",
-        "resolved": "10.2.0",
-        "contentHash": "E7KSyFFOGheeoDYMmjhO5COy11UmQGs8s2WaJmJr3PFJD4XN1zrninI26c18hLbXnao2VmKjIdi8uc8k/n1tRA==",
+        "resolved": "10.5.1",
+        "contentHash": "rxik2vmBFkE2AuOaFhH9b5ZgX6lxA1f1vFpkfw/tt3fmIHN2NmgsL8G34mOl2OQgfrpIeexboTNE2D0eEo8dXA==",
         "dependencies": {
-          "JasperFx": "3.20.1"
+          "JasperFx": "3.33.0"
         }
       },
       "Weasel.Postgresql": {
         "type": "Transitive",
-        "resolved": "10.2.0",
-        "contentHash": "6Pmf3H7C08tJa/DRJbkkI+qveXirG45cl9cYTSmt/ppubDeSL0O+p4S7zs+V5uBLvR6JqVxOTTl1vNOoPhqU6w==",
+        "resolved": "10.5.1",
+        "contentHash": "yJ9byprmrZwUD00Suimu7EJMr2UR9GqNqJiihI1uE6kAqO/Nhk8Oh2+7D75+rYBdkyVHo5mFhqUKJIh/izdprg==",
         "dependencies": {
-          "JasperFx.Events": "3.20.1",
+          "JasperFx.Events": "3.33.0",
           "Npgsql": "11.0.0",
           "Npgsql.NetTopologySuite": "11.0.0",
-          "Weasel.Core": "10.2.0"
+          "Weasel.Core": "10.5.1"
         }
       },
       "Weasel.Storage": {
         "type": "Transitive",
-        "resolved": "10.2.0",
-        "contentHash": "9/1k3Yu+8tmPO/O8KxRw+RlwlgKh28NiE6jlaKu1IYuoR5HBawNpoChQzXklCmTfNbOhc6D3uAP5RmxkiQ/3bQ==",
+        "resolved": "10.5.1",
+        "contentHash": "wymPoB+Rh+XxddD6rSF++//oPKEMCkbEzTwioU5zfJF1AiKupUdWLL+P4Ni55/kzlHeT0t1kP/vwSDDLOgyWIw==",
         "dependencies": {
-          "JasperFx.Events": "3.20.1",
-          "Weasel.Core": "10.2.0"
+          "JasperFx.Events": "3.33.0",
+          "Weasel.Core": "10.5.1"
         }
       },
       "WolverineFx": {
         "type": "Transitive",
-        "resolved": "7.2.0",
-        "contentHash": "VjIs6fCdJA4vNdrgo+0fV/E0Xi5t+UnTYu7OTVcMmocKGYDVtUkTK5GZmZw6dsKjl8WjJD2KfUCLUSbztKv/FQ==",
+        "resolved": "7.4.3",
+        "contentHash": "UVodoJhQGf8GecbQMZxYDVz5243jS/rkK6n5ttq8gaCM32XbVf94hkKhl7+/GXRb8tEd0p2d8ZKDlddMdFR1+Q==",
         "dependencies": {
           "Cronos": "0.11.0",
-          "JasperFx": "3.30.0",
-          "JasperFx.Events": "3.30.0",
-          "JasperFx.SourceGenerator": "3.30.0",
+          "JasperFx": "3.38.1",
+          "JasperFx.Events": "3.38.1",
+          "JasperFx.SourceGenerator": "3.38.1",
           "NewId": "4.0.1",
-          "WolverineFx.Analyzers": "7.2.0"
+          "WolverineFx.Analyzers": "7.4.3"
         }
       },
       "WolverineFx.Analyzers": {
         "type": "Transitive",
-        "resolved": "7.2.0",
-        "contentHash": "VTWqTfwp49nY1K0aqXwVXN/oook1HQUBcQ4T9+GTwOAx+1KOD3pVwzQuvJriQ3hYFyMNgZBaopwWg3tkaACrag=="
+        "resolved": "7.4.3",
+        "contentHash": "kErecf7n6XS9TON9rmzzX/ZuKHtd0BwM9qvBBc4Qw8oVDy/oVT9iN0C0ZagvN66hsbIoWIxAM3c/b3sbOjF9Gw=="
       },
       "WolverineFx.Postgresql": {
         "type": "Transitive",
-        "resolved": "7.2.0",
-        "contentHash": "6bb3acWpLb9GQ+9/UNnw1nSvnzopWkksKgZQ7sb2om32f8HMBXyUFrvYygJO8mHyJ2We/sJviL7LLKfmnuQaEQ==",
+        "resolved": "7.4.3",
+        "contentHash": "nPAquonxFfdBA7GWGPTd+JQAtQNG0LajqCR9zIA8Su0gyPxx0g34ZM5HDI1UZZBq2lXpjM31VJdoXIDKGFFKdg==",
         "dependencies": {
-          "Weasel.Postgresql": "10.2.0",
-          "WolverineFx.RDBMS": "7.2.0"
+          "Weasel.Postgresql": "10.5.1",
+          "WolverineFx.RDBMS": "7.4.3"
         }
       },
       "WolverineFx.RDBMS": {
         "type": "Transitive",
-        "resolved": "7.2.0",
-        "contentHash": "cC9ikt2qx30oWSX9wnhRdx25JPMEkbeYlGvrwA6DhbNJcOpciWCgv4TQT4ojuXkAozOsPJih21iu9d8GmJ4HBQ==",
+        "resolved": "7.4.3",
+        "contentHash": "Wv4td5eFmgzQc6I21cvzcdLbHC8Ix2QG92pOAkB8a9nhgLT44dBJAT9xJRPOvwt1Ta4C4mLw3VcJcHlEfDwQbQ==",
         "dependencies": {
-          "Weasel.Core": "10.2.0",
-          "WolverineFx": "7.2.0"
+          "Weasel.Core": "10.5.1",
+          "WolverineFx": "7.4.3"
         }
       },
       "WolverineFx.RuntimeCompilation": {
@@ -733,9 +733,9 @@
         "dependencies": {
           "AndreGoepel.Core": "[2.0.0, )",
           "AndreGoepel.FinanceApp.Domain": "[1.0.0, )",
-          "Marten": "[10.4.0, )",
+          "Marten": "[10.7.0, )",
           "Microsoft.Extensions.Http.Resilience": "[11.1.0, )",
-          "WolverineFx.Marten": "[7.2.0, )"
+          "WolverineFx.Marten": "[7.4.3, )"
         }
       },
       "andregoepel.financeapp.connectors": {
@@ -751,8 +751,8 @@
         "dependencies": {
           "AndreGoepel.Core": "[2.0.0, )",
           "AndreGoepel.Marten.Configuration": "[2.0.0, )",
-          "Marten": "[10.4.0, )",
-          "WolverineFx.Marten": "[7.2.0, )"
+          "Marten": "[10.7.0, )",
+          "WolverineFx.Marten": "[7.4.3, )"
         }
       },
       "AndreGoepel.Marten.Configuration": {
@@ -776,13 +776,13 @@
       },
       "WolverineFx.Marten": {
         "type": "CentralTransitive",
-        "requested": "[7.2.0, )",
-        "resolved": "7.2.0",
-        "contentHash": "G4JMmw/7YP1vEx1cLDLAsf8+mu2NUSa3z/APwVmfLP3cYm90IVCfcsVlv1CrdivmSgBVmYSmQYRdk7FalLXxLw==",
+        "requested": "[7.4.3, )",
+        "resolved": "7.4.3",
+        "contentHash": "yd9KOyJdMQl5Z3uVmPMYpfa6GlzdhsghmpZXzWy6dxLEUmPpnlzaDPV6a3+tnbwpUOiXYHZV0kcHPRT1cYOzBA==",
         "dependencies": {
-          "Marten": "10.3.1",
-          "Weasel.Storage": "10.2.0",
-          "WolverineFx.Postgresql": "7.2.0"
+          "Marten": "10.7.0",
+          "Weasel.Storage": "10.5.1",
+          "WolverineFx.Postgresql": "7.4.3"
         }
       }
     }
