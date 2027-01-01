@@ -4,25 +4,25 @@
     "net11.0": {
       "AndreGoepel.Testing.Bunit": {
         "type": "Direct",
-        "requested": "[2.0.0, )",
-        "resolved": "2.0.0",
-        "contentHash": "FSO6mZzkmJTpVquUk2q8WzvcaeTZ2Fh2GWoXeU6I0e++QvC8dY7gR3DlGYUTb0TLubo+f6Kqdum24WwGDgz29w==",
+        "requested": "[2.0.3, )",
+        "resolved": "2.0.3",
+        "contentHash": "6q3XdJaQXyhh/Vwl0KudOxDbPb82ZXHIC7Z2C9bSe96hb1+U2SqFLFhU0QMZA8I+fkNDTBmt+iK+wQZql5OTSQ==",
         "dependencies": {
-          "AngleSharp": "1.11.1",
+          "AngleSharp": "1.11.4",
           "bunit": "2.15.2"
         }
       },
       "bunit": {
         "type": "Direct",
-        "requested": "[2.15.2, )",
-        "resolved": "2.15.2",
-        "contentHash": "Q9DaeZ/dUUiM4+jnr+qqrxB7xIPBbMa+sLatOXvDHAHIseXV52N4cI5JJzaz/hgFnfgJuIh6U70t+J0+6EGd/g==",
+        "requested": "[2.16.3, )",
+        "resolved": "2.16.3",
+        "contentHash": "lrJ4dMz4a9wxmK4DX7fZ8yilo92fuuCrLCFTmsRvZN9L06quvjPe2FzQl77Kzxrc6DEGjKq+nGoMztzv9UuIbg==",
         "dependencies": {
-          "AngleSharp": "1.10.1",
-          "AngleSharp.Css": "1.4.1",
+          "AngleSharp": "1.11.3",
+          "AngleSharp.Css": "1.6.1",
           "AngleSharp.Diffing": "1.1.1",
-          "Microsoft.AspNetCore.Components.WebAssembly": "11.0.0",
-          "Microsoft.AspNetCore.Components.WebAssembly.Authentication": "11.0.0"
+          "Microsoft.AspNetCore.Components.WebAssembly": "11.0.1",
+          "Microsoft.AspNetCore.Components.WebAssembly.Authentication": "11.0.1"
         }
       },
       "coverlet.collector": {
@@ -67,13 +67,13 @@
       },
       "AndreGoepel.AppFoundation.Core": {
         "type": "Transitive",
-        "resolved": "3.0.0",
-        "contentHash": "h3qm6CMx6p9qy6cuswZT456PeeMTzoamfl11ze+FgNDSjhBIxGyKfmE2wgC7JoYiEIYPizc/VK4dUf/YtmkFkg=="
+        "resolved": "3.0.1",
+        "contentHash": "DOjUD8Ym/qOGucQKbreesovtW07SGSTijTIVk2yghHj3Wvs91RP82PhsEwlS0hSSdJps7PUzM5XvV8kbOObEEw=="
       },
       "AndreGoepel.AppFoundation.MailService": {
         "type": "Transitive",
-        "resolved": "3.0.0",
-        "contentHash": "/w5bG8/Xen7wMM8NgeAk4O5CTvKI4IbHwD11+1xD+NIGCVoVr6AUdrcNabLpgMy24AuuWRfh2CzZDzWmWTLmsA==",
+        "resolved": "3.0.1",
+        "contentHash": "NXGzclp00q0W9ETeSHN/GHyrko3z6wfSCOVZhJNWkkGtAd5B2TBm/nGIHVc89+5Py1xeLPeqCCHJgCEK6MmClw==",
         "dependencies": {
           "AndreGoepel.Core": "2.0.0",
           "AndreGoepel.Marten.Configuration": "2.0.0",
@@ -85,8 +85,8 @@
       },
       "AndreGoepel.AppFoundation.ServiceDefaults": {
         "type": "Transitive",
-        "resolved": "3.0.0",
-        "contentHash": "pYj8SAf8K7hssDn4U9am3+S2P4JJxizY/SPJAGYZ13M2XP2MswMnMk6J9iP2C4XHHPTmOVl3h7I8zv7wYNUwog==",
+        "resolved": "3.0.1",
+        "contentHash": "ygDeF5UrjE42tgju48y5VW9dhmIK82MnRY8OpBK80HWYZ36PrJBYe43uuhTeHxrZmP/gA0sEuE/Q50nb5oaeHQ==",
         "dependencies": {
           "Microsoft.Extensions.Http.Resilience": "11.1.0",
           "Microsoft.Extensions.ServiceDiscovery": "11.1.0",
@@ -99,12 +99,12 @@
       },
       "AndreGoepel.Marten.Identity": {
         "type": "Transitive",
-        "resolved": "3.0.1",
-        "contentHash": "E/6eXZCRzu49Ogk9aSYcAhj7Civ54cngufjJ0jK8rMGGRPPKij8sCvWHcJdIt3zcvMgYNdbQ1vEcu7cmL2k6eA==",
+        "resolved": "3.0.3",
+        "contentHash": "92vzXXsp4tGNa8wDUte/z/cFcNrzVr4PDgolMiZ5dBrakP/oZq0CPEygxSUjubLKOJzG4V2wiUe8yNtVIKZKqw==",
         "dependencies": {
           "AndreGoepel.Core": "2.0.0",
           "AndreGoepel.Marten.Configuration": "2.0.0",
-          "AndreGoepel.Marten.Identity.Abstractions": "3.0.1",
+          "AndreGoepel.Marten.Identity.Abstractions": "3.0.3",
           "Marten": "10.3.0",
           "Marten.AspNetCore": "10.3.0",
           "Quartz.Extensions.Hosting": "4.10.0"
@@ -112,20 +112,20 @@
       },
       "AndreGoepel.Marten.Identity.Abstractions": {
         "type": "Transitive",
-        "resolved": "3.0.1",
-        "contentHash": "Jy/0tpvZbNZ9/FlVvtjyfB/4FsPe0z/zjfckAxOGGljC1sWne2LYBnKWFrSVVhaqA+EXQ8KXchQk12SUTR2tQQ=="
+        "resolved": "3.0.3",
+        "contentHash": "MoGOwhXx0Tr0m6t9cQPuqyM0CxfpfGU09B2h0HzR7QE8Na0d3TeaQjpNzpGb8r7+r7w5qbDX8Zd1gGzxYMTWkQ=="
       },
       "AngleSharp": {
         "type": "Transitive",
-        "resolved": "1.11.1",
-        "contentHash": "BskcFc5NYE33WUoUQyL3xOimeaWRlkV7pSdEfgVal20l9qoS/L1dwDBxug9nGVzWk7FF68HPtHWD6XgjrK1x3w=="
+        "resolved": "1.11.4",
+        "contentHash": "LYU+UxlKjeKNflWAum3Of3gyhvv5hZW8oXftKZhMlriHQ++7iqBS9vJx3rCVfayJWSyXPc3TqJYT0x79zPdT1w=="
       },
       "AngleSharp.Css": {
         "type": "Transitive",
-        "resolved": "1.4.1",
-        "contentHash": "ZQ8g7jNFeTMSucR7GcqtXH2bzYAI4E2r6TM8kqnb61Yv3ROfbDc1lQG2+p5oCVBe2gQQxSHuJl499R1mmko0wA==",
+        "resolved": "1.6.1",
+        "contentHash": "Msu5W/zry7dwI/otmGvyCm+h+Ol/K9Etyjkf9XFxqyFs8wgvaJ9spF0SvlvPsLC3fLWDVpte3+LLhZUmD6XaCA==",
         "dependencies": {
-          "AngleSharp": "[1.10.0, 2.0.0)"
+          "AngleSharp": "[1.11.0, 2.0.0)"
         }
       },
       "AngleSharp.Diffing": {
@@ -164,8 +164,8 @@
       },
       "JasperFx": {
         "type": "Transitive",
-        "resolved": "3.30.0",
-        "contentHash": "B4TAhoR0862ZrWAtt8GzSJ8CyPCHCY7jTQp8lM/y10MunSnT93PANgd3ATec9CVI82+6e853Hfylew0QH+qpOQ==",
+        "resolved": "3.38.1",
+        "contentHash": "pJMOB6I8lnJyQiCjXKSO7jGnhkSL4E4o5fmKwvZYONmGwkw/oxMAai9dbCQtq201UBNtZGaNgIL+XraoNcZAxg==",
         "dependencies": {
           "FastExpressionCompiler": "6.0.0",
           "ImTools": "4.0.0",
@@ -176,10 +176,10 @@
       },
       "JasperFx.Events": {
         "type": "Transitive",
-        "resolved": "3.30.0",
-        "contentHash": "63phSeWKS8hQvI/7iL5qChUA7eP2vUKhQuPf0Yuad+w4E6mWkLiryOlZYhLSWWxcB92smOGTfucTJPPQDzBWcQ==",
+        "resolved": "3.38.1",
+        "contentHash": "hY1y7wlgOR9VNofQxbJ3aUDdM+BmHDpISsTx2K/0O9GepE8S9/tCMcvV4ArQeUb2t8tZ8E/sfEdMC8QRzQJXzg==",
         "dependencies": {
-          "JasperFx": "3.30.0"
+          "JasperFx": "3.38.1"
         }
       },
       "JasperFx.RuntimeCompiler": {
@@ -221,16 +221,16 @@
       },
       "Microsoft.AspNetCore.Components.WebAssembly": {
         "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "ALx0RdIo5DXIFN/HxSCrcrpSrptaYhBelAMWeh8JJidux3Qjx0Zu+D0bB7XcGgwWk0/UAs7zgzEERNg4WgcgQQ==",
+        "resolved": "11.0.1",
+        "contentHash": "OYvS7GNmeA15VXaXxivSLBN7wyRkScwcTycVRiwYnzbS+3ddFtqTj6F2916JcBr0H99uBvqfhmAx7+N2kpJPLw==",
         "dependencies": {
-          "Microsoft.JSInterop.WebAssembly": "11.0.0"
+          "Microsoft.JSInterop.WebAssembly": "11.0.1"
         }
       },
       "Microsoft.AspNetCore.Components.WebAssembly.Authentication": {
         "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "6KBbiQYjaJ1jio/V25V/7MCrg8Y+t7jYlA18lMdtdo8tpXrUACaUYmeCQhQQSDTsveT00jJkwi7ZjlvoBgAZMQ=="
+        "resolved": "11.0.1",
+        "contentHash": "d+6qN/Th51Z/ELh/66eK9N9woNe0WoToQcAyc8gGkk0hOvSyxzUZ+XSC97KmWrrgQ5PWaKBTURjBh8awmNtuPw=="
       },
       "Microsoft.AspNetCore.HeaderPropagation": {
         "type": "Transitive",
@@ -462,8 +462,8 @@
       },
       "Microsoft.JSInterop.WebAssembly": {
         "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "bleuot+tja5TWg/MyxxBGZRnM9uaovoYDZpGSpsyZ3COlk4Ltc5NZUcGAYuk09C1YU+Qp/F9Hbdn+cOJg/10tQ=="
+        "resolved": "11.0.1",
+        "contentHash": "lxvG6i8VUWZBA57U4xun4aUm7m+YQnFE+lcebeNxJ5yhetj/PrA0q9X22aivrm17Wc4OVvHj2x8xDXr6AfBGEA=="
       },
       "Microsoft.Testing.Extensions.Telemetry": {
         "type": "Transitive",
@@ -719,30 +719,30 @@
       },
       "Weasel.Core": {
         "type": "Transitive",
-        "resolved": "10.2.0",
-        "contentHash": "E7KSyFFOGheeoDYMmjhO5COy11UmQGs8s2WaJmJr3PFJD4XN1zrninI26c18hLbXnao2VmKjIdi8uc8k/n1tRA==",
+        "resolved": "10.5.0",
+        "contentHash": "RWYt+V3Eu+Rj0ignhnkLKQWJCxNh9o458iFqR5MGCn2yXxhy4oMMAQbFGXa+O3IxU1+F/j4XcWl9cfPW9qVlZw==",
         "dependencies": {
-          "JasperFx": "3.20.1"
+          "JasperFx": "3.33.0"
         }
       },
       "Weasel.Postgresql": {
         "type": "Transitive",
-        "resolved": "10.2.0",
-        "contentHash": "6Pmf3H7C08tJa/DRJbkkI+qveXirG45cl9cYTSmt/ppubDeSL0O+p4S7zs+V5uBLvR6JqVxOTTl1vNOoPhqU6w==",
+        "resolved": "10.5.0",
+        "contentHash": "bFqLDMJbTDsEJbgjxfdWUhS78KJCR6rTkalqxvCNAqXkNecGnIqm6ermzXoCSFjFpofmpASG8b/yRrMdh62ejw==",
         "dependencies": {
-          "JasperFx.Events": "3.20.1",
+          "JasperFx.Events": "3.33.0",
           "Npgsql": "11.0.0",
           "Npgsql.NetTopologySuite": "11.0.0",
-          "Weasel.Core": "10.2.0"
+          "Weasel.Core": "10.5.0"
         }
       },
       "Weasel.Storage": {
         "type": "Transitive",
-        "resolved": "10.2.0",
-        "contentHash": "9/1k3Yu+8tmPO/O8KxRw+RlwlgKh28NiE6jlaKu1IYuoR5HBawNpoChQzXklCmTfNbOhc6D3uAP5RmxkiQ/3bQ==",
+        "resolved": "10.5.0",
+        "contentHash": "W83o2pIddmhac02b7kMGQrWb2WR+YGOZly65rUuEHjhicQuy1UrXb5JYDXIbIeJIU89CIAdrwX2ZgfHHMJVDOA==",
         "dependencies": {
-          "JasperFx.Events": "3.20.1",
-          "Weasel.Core": "10.2.0"
+          "JasperFx.Events": "3.33.0",
+          "Weasel.Core": "10.5.0"
         }
       },
       "WolverineFx": {
@@ -861,18 +861,18 @@
       "andregoepel.financeapp": {
         "type": "Project",
         "dependencies": {
-          "AndreGoepel.AppFoundation": "[3.0.0, )",
-          "AndreGoepel.AppFoundation.Hosting": "[3.0.0, )",
+          "AndreGoepel.AppFoundation": "[3.0.1, )",
+          "AndreGoepel.AppFoundation.Hosting": "[3.0.1, )",
           "AndreGoepel.Core": "[2.0.0, )",
-          "AndreGoepel.Design.Blazor": "[2.0.1, )",
+          "AndreGoepel.Design.Blazor": "[2.0.3, )",
           "AndreGoepel.FinanceApp.Categorization": "[1.0.0, )",
           "AndreGoepel.FinanceApp.Connectors": "[1.0.0, )",
           "AndreGoepel.FinanceApp.Domain": "[1.0.0, )",
-          "AndreGoepel.Marten.Identity.Blazor": "[3.0.1, )",
-          "Marten": "[10.4.0, )",
+          "AndreGoepel.Marten.Identity.Blazor": "[3.0.3, )",
+          "Marten": "[10.7.0, )",
           "Microsoft.VisualStudio.Azure.Containers.Tools.Targets": "[1.23.0, )",
           "Quartz.Extensions.Hosting": "[4.10.0, )",
-          "Radzen.Blazor": "[13.8.1, )"
+          "Radzen.Blazor": "[13.8.2, )"
         }
       },
       "andregoepel.financeapp.categorization": {
@@ -880,7 +880,7 @@
         "dependencies": {
           "AndreGoepel.Core": "[2.0.0, )",
           "AndreGoepel.FinanceApp.Domain": "[1.0.0, )",
-          "Marten": "[10.4.0, )",
+          "Marten": "[10.7.0, )",
           "Microsoft.Extensions.Http.Resilience": "[11.1.0, )",
           "WolverineFx.Marten": "[7.2.0, )"
         }
@@ -897,20 +897,20 @@
         "type": "Project",
         "dependencies": {
           "AndreGoepel.Core": "[2.0.0, )",
-          "AndreGoepel.Marten.Configuration": "[2.0.0, )",
-          "Marten": "[10.4.0, )",
+          "AndreGoepel.Marten.Configuration": "[2.0.2, )",
+          "Marten": "[10.7.0, )",
           "WolverineFx.Marten": "[7.2.0, )"
         }
       },
       "AndreGoepel.AppFoundation": {
         "type": "CentralTransitive",
-        "requested": "[3.0.0, )",
-        "resolved": "3.0.0",
-        "contentHash": "XAZ739+VapvJ2fLytM250P5LYlvzi06I4NkdM+YsAPndaiAvbrMnnM38vhN0K9Hj4HjzP6cyqTGBBHs5KjS0JA==",
+        "requested": "[3.0.1, )",
+        "resolved": "3.0.1",
+        "contentHash": "SpgkBppKzTHm7JLIu9oADttJ5jyxSd8eze+N3GzJCZ87jcgAbvVCTFCZyu9+MLXx6Qqtq0NGKT2s3VyxrKNByA==",
         "dependencies": {
-          "AndreGoepel.AppFoundation.Core": "3.0.0",
-          "AndreGoepel.AppFoundation.MailService": "3.0.0",
-          "AndreGoepel.Design.Blazor": "2.0.0",
+          "AndreGoepel.AppFoundation.Core": "3.0.1",
+          "AndreGoepel.AppFoundation.MailService": "3.0.1",
+          "AndreGoepel.Design.Blazor": "2.0.1",
           "AndreGoepel.Marten.Identity.Blazor": "3.0.1",
           "Marten": "10.4.0",
           "Npgsql": "11.0.0",
@@ -920,14 +920,14 @@
       },
       "AndreGoepel.AppFoundation.Hosting": {
         "type": "CentralTransitive",
-        "requested": "[3.0.0, )",
-        "resolved": "3.0.0",
-        "contentHash": "KTufdyzTUsz6aYnDqe5DdS23k97jBMHlOTha7ZGLjxC0yIrXj/JTF/cauNDv2U9g4Q3DK/SQraryT4KqaJVZ/g==",
+        "requested": "[3.0.1, )",
+        "resolved": "3.0.1",
+        "contentHash": "fgrU9sSbcxRDtwRC8X++InKrhqo3/6At9qRbcEYPz07RCvGTGO+1ltrlBZTWQY7E//GxiW2pTYBA8TfZKShZ9A==",
         "dependencies": {
-          "AndreGoepel.AppFoundation": "3.0.0",
-          "AndreGoepel.AppFoundation.Core": "3.0.0",
-          "AndreGoepel.AppFoundation.MailService": "3.0.0",
-          "AndreGoepel.AppFoundation.ServiceDefaults": "3.0.0",
+          "AndreGoepel.AppFoundation": "3.0.1",
+          "AndreGoepel.AppFoundation.Core": "3.0.1",
+          "AndreGoepel.AppFoundation.MailService": "3.0.1",
+          "AndreGoepel.AppFoundation.ServiceDefaults": "3.0.1",
           "AndreGoepel.Marten.Configuration": "2.0.0",
           "AndreGoepel.Marten.Identity.Blazor": "3.0.1",
           "Marten": "10.4.0",
@@ -948,46 +948,46 @@
       },
       "AndreGoepel.Design.Blazor": {
         "type": "CentralTransitive",
-        "requested": "[2.0.1, )",
-        "resolved": "2.0.1",
-        "contentHash": "eO+Gf+cXl7eO+wo6bY2Fzo9n/1+StKEF11RxI6SAv62m0ApzJt/CukbMQj/fRDtciM8LNSQbHSX5b+aTV0pXow==",
+        "requested": "[2.0.3, )",
+        "resolved": "2.0.3",
+        "contentHash": "fsBOHFO5iJw6xAFn19vBJlGdG7H+kpj3wtvCMHqBHpF+MgOcMvaMavoQTt4IghLFySiepKzOIv8tmt5S/0fygA==",
         "dependencies": {
-          "Radzen.Blazor": "13.8.0"
+          "Radzen.Blazor": "13.8.2"
         }
       },
       "AndreGoepel.Marten.Configuration": {
         "type": "CentralTransitive",
-        "requested": "[2.0.0, )",
-        "resolved": "2.0.0",
-        "contentHash": "sjU6ri/hbczyR7MNvPhuIvsPZAMnUs7f38fLXG/GFQpQNrRjh8xffNfkO46/iyHZvG93HCcxgdRur9uQ45cWWA==",
+        "requested": "[2.0.2, )",
+        "resolved": "2.0.2",
+        "contentHash": "kALnL0xO7fzyo/esLOowPDDR9HPHlohLf2nsoUdYpEC6d4Pu4apeWTfns1gN+Jf8yGtlJhsovkTmb0Vu1isWKw==",
         "dependencies": {
-          "Marten": "10.3.0"
+          "Marten": "10.7.0"
         }
       },
       "AndreGoepel.Marten.Identity.Blazor": {
         "type": "CentralTransitive",
-        "requested": "[3.0.1, )",
-        "resolved": "3.0.1",
-        "contentHash": "dtiVFSqpeJCM2DkRgpRAiMgc8y1eBOXFi/FtOjjwh/YDz3FueIxSGZOIXQNcBkMNLJ7BKuMhBTdstWSNPp2Odw==",
+        "requested": "[3.0.3, )",
+        "resolved": "3.0.3",
+        "contentHash": "aborH/g4c0KQ9KbV84SqrASoN7eRbhAOCFtF252wHHj+Ysj/+3YEp9x1oaoXwTFf3aEY2EGZ91LoBGsZM1gZqw==",
         "dependencies": {
           "AndreGoepel.Design.Blazor": "2.0.0",
           "AndreGoepel.Marten.Configuration": "2.0.0",
-          "AndreGoepel.Marten.Identity": "3.0.1",
+          "AndreGoepel.Marten.Identity": "3.0.3",
           "Marten": "10.3.0",
           "Radzen.Blazor": "13.8.0"
         }
       },
       "Marten": {
         "type": "CentralTransitive",
-        "requested": "[10.4.0, )",
-        "resolved": "10.4.0",
-        "contentHash": "DHUG73SNk8nD5RoYYbMHcfS24O9nEYTrdcohjj4kjC0RpiD5KB/luA/SGIAaMvSeSSG593ylXB0LD9WuSjhrwA==",
+        "requested": "[10.7.0, )",
+        "resolved": "10.7.0",
+        "contentHash": "NaCruJwgvmYMqiGRztY6hfRqm73juP3xPDzs2kmDGim/Lk22TjrHVRbkmHesTeFAaQHSYMsBQsBe6pYAdOR6gg==",
         "dependencies": {
-          "JasperFx": "3.27.0",
-          "JasperFx.Events": "3.27.0",
+          "JasperFx": "3.38.1",
+          "JasperFx.Events": "3.38.1",
           "Microsoft.IO.RecyclableMemoryStream": "3.0.1",
-          "Weasel.Postgresql": "10.2.0",
-          "Weasel.Storage": "10.2.0"
+          "Weasel.Postgresql": "10.5.0",
+          "Weasel.Storage": "10.5.0"
         }
       },
       "Microsoft.Extensions.Http.Resilience": {
@@ -1017,9 +1017,9 @@
       },
       "Radzen.Blazor": {
         "type": "CentralTransitive",
-        "requested": "[13.8.1, )",
-        "resolved": "13.8.1",
-        "contentHash": "BlzL7qGRCovLN2qLRd2HKkjQaeIYAznzup/0NV1cjzBCg5+ooGkTJ2aVq9Om1egjkVDj59P1PXS1oc9raDMj1A==",
+        "requested": "[13.8.2, )",
+        "resolved": "13.8.2",
+        "contentHash": "OSrHa9hkcljNwM5RNblgMlrlxadSvW4MocwB1agp/ofnO4Sap9BPsHbsGImeynigXrm05w7aKU6LbwTBQ8gdzA==",
         "dependencies": {
           "Microsoft.Extensions.AI": "10.11.1"
         }
