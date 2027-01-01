@@ -5,7 +5,7 @@
 
   <ItemGroup Label="AndreGoepel">
     <PackageVersion Include="AndreGoepel.AppFoundation" Version="3.0.0" />
-    <PackageVersion Include="AndreGoepel.AppFoundation.Aspire" Version="3.0.0" />
+    <PackageVersion Include="AndreGoepel.AppFoundation.Aspire" Version="4.0.0" />
     <PackageVersion Include="AndreGoepel.AppFoundation.Hosting" Version="3.0.0" />
     <PackageVersion Include="AndreGoepel.Core" Version="2.0.0" />
     <PackageVersion Include="AndreGoepel.Design.Blazor" Version="2.0.1" />
